@@ -1,0 +1,12 @@
+{
+  "build_number": 191,
+  "version": "develop",
+  "release_date": "2026-11-28T06:14:18Z",
+  "download_url": "https://github.com/0x48lab/hackCraft2-public/releases/download/stable-191/hackcraft2-1.21.x-R117-all.jar",
+  "source_commit_hash": "5b32b79ae21684c694ea53ab265dd966a79b7aaf",
+  "public_commit_hash": "9444270c6034c347206e1b9b8e55be48a57ee6a9",
+  "paper_version": "-R0.1-SNAPSHOT",
+  "release_tag": "stable-191",
+  "jar_filename": "hackcraft2-1.21.x-R117-all.jar",
+  "jar_size": 185475701
+}

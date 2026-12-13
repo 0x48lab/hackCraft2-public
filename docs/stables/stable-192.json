@@ -1,0 +1,12 @@
+{
+  "build_number": 192,
+  "version": "develop",
+  "release_date": "2026-12-13T14:39:20Z",
+  "download_url": "https://github.com/0x48lab/hackCraft2-public/releases/download/stable-192/hackcraft2-26.3-R118-all.jar",
+  "source_commit_hash": "c3b948025e36fae0c3c1df006c2725e8a33f56b9",
+  "public_commit_hash": "e5eb8d4de15ef3580feabee05cad9c01f56b9f90",
+  "paper_version": "26.3.build.273-stable",
+  "release_tag": "stable-192",
+  "jar_filename": "hackcraft2-26.3-R118-all.jar",
+  "jar_size": 191309102
+}
